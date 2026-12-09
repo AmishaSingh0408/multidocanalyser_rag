@@ -1,0 +1,8 @@
+Retrieval-Augmented Generation (RAG) combines information retrieval with large language models.
+
+First, documents are converted into smaller chunks.
+Next, each chunk is converted into a numerical representation called an embedding.
+These embeddings are stored in a vector database such as FAISS.
+
+When a user asks a question, the system retrieves the most relevant chunks.
+The retrieved information is then passed to a language model to generate a grounded answer.

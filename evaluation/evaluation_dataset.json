@@ -1,0 +1,288 @@
+
+{
+  "dataset_name": "Multi-Document RAG Evaluation Dataset",
+  "version": "1.0",
+  "description": "Evaluation questions grounded in rag_intro.txt and rag_intro.pdf.",
+  "questions": [
+    {
+      "id": 1,
+      "question": "What does RAG stand for?",
+      "expected_answer": "Retrieval-Augmented Generation.",
+      "answerable": true,
+      "relevant_sources": ["rag_intro.txt"]
+    },
+    {
+      "id": 2,
+      "question": "What does Retrieval-Augmented Generation combine?",
+      "expected_answer": "It combines information retrieval with large language models.",
+      "answerable": true,
+      "relevant_sources": ["rag_intro.txt"]
+    },
+    {
+      "id": 3,
+      "question": "What is the first step in the RAG document processing workflow?",
+      "expected_answer": "Documents are converted into smaller chunks.",
+      "answerable": true,
+      "relevant_sources": ["rag_intro.txt"]
+    },
+    {
+      "id": 4,
+      "question": "What happens after documents are divided into chunks?",
+      "expected_answer": "Each chunk is converted into a numerical representation called an embedding.",
+      "answerable": true,
+      "relevant_sources": ["rag_intro.txt"]
+    },
+    {
+      "id": 5,
+      "question": "What is an embedding?",
+      "expected_answer": "An embedding is a numerical representation of a chunk of text.",
+      "answerable": true,
+      "relevant_sources": ["rag_intro.txt"]
+    },
+    {
+      "id": 6,
+      "question": "Where are embeddings stored?",
+      "expected_answer": "Embeddings are stored in a vector database.",
+      "answerable": true,
+      "relevant_sources": ["rag_intro.txt"]
+    },
+    {
+      "id": 7,
+      "question": "Which vector database is mentioned in the document?",
+      "expected_answer": "FAISS.",
+      "answerable": true,
+      "relevant_sources": ["rag_intro.txt"]
+    },
+    {
+      "id": 8,
+      "question": "What happens when a user asks a question in a RAG system?",
+      "expected_answer": "The system retrieves the most relevant chunks.",
+      "answerable": true,
+      "relevant_sources": ["rag_intro.txt"]
+    },
+    {
+      "id": 9,
+      "question": "What happens to the retrieved information?",
+      "expected_answer": "It is passed to a language model to generate a grounded answer.",
+      "answerable": true,
+      "relevant_sources": ["rag_intro.txt"]
+    },
+    {
+      "id": 10,
+      "question": "What generates the final answer in RAG?",
+      "expected_answer": "A language model generates the answer using the retrieved information.",
+      "answerable": true,
+      "relevant_sources": ["rag_intro.txt"]
+    },
+    {
+      "id": 11,
+      "question": "Does RAG use information retrieval?",
+      "expected_answer": "Yes. RAG combines information retrieval with large language models.",
+      "answerable": true,
+      "relevant_sources": ["rag_intro.txt"]
+    },
+    {
+      "id": 12,
+      "question": "Are documents processed as smaller chunks in RAG?",
+      "expected_answer": "Yes. Documents are converted into smaller chunks.",
+      "answerable": true,
+      "relevant_sources": ["rag_intro.txt"]
+    },
+    {
+      "id": 13,
+      "question": "Are embeddings numerical representations?",
+      "expected_answer": "Yes. Each chunk is converted into a numerical representation called an embedding.",
+      "answerable": true,
+      "relevant_sources": ["rag_intro.txt"]
+    },
+    {
+      "id": 14,
+      "question": "Does RAG retrieve relevant chunks when a user asks a question?",
+      "expected_answer": "Yes. The system retrieves the most relevant chunks for the question.",
+      "answerable": true,
+      "relevant_sources": ["rag_intro.txt"]
+    },
+    {
+      "id": 15,
+      "question": "What is the purpose of retrieving chunks?",
+      "expected_answer": "The retrieved information is passed to a language model to generate a grounded answer.",
+      "answerable": true,
+      "relevant_sources": ["rag_intro.txt"]
+    },
+    {
+      "id": 16,
+      "question": "Which type of database stores embeddings?",
+      "expected_answer": "A vector database stores embeddings.",
+      "answerable": true,
+      "relevant_sources": ["rag_intro.txt"]
+    },
+    {
+      "id": 17,
+      "question": "What does the language model receive in the RAG workflow?",
+      "expected_answer": "The language model receives the retrieved information.",
+      "answerable": true,
+      "relevant_sources": ["rag_intro.txt"]
+    },
+    {
+      "id": 18,
+      "question": "What kind of answer does RAG aim to generate?",
+      "expected_answer": "A grounded answer based on retrieved information.",
+      "answerable": true,
+      "relevant_sources": ["rag_intro.txt"]
+    },
+    {
+      "id": 19,
+      "question": "How does RAG process PDF documents?",
+      "expected_answer": "It extracts text, splits it into chunks, and retrieves relevant information.",
+      "answerable": true,
+      "relevant_sources": ["rag_intro.pdf"]
+    },
+    {
+      "id": 20,
+      "question": "What is extracted from a PDF during RAG processing?",
+      "expected_answer": "Text is extracted from the PDF.",
+      "answerable": true,
+      "relevant_sources": ["rag_intro.pdf"]
+    },
+    {
+      "id": 21,
+      "question": "What happens after text is extracted from a PDF?",
+      "expected_answer": "The text is split into chunks.",
+      "answerable": true,
+      "relevant_sources": ["rag_intro.pdf"]
+    },
+    {
+      "id": 22,
+      "question": "Does RAG retrieve relevant information from PDF documents?",
+      "expected_answer": "Yes. RAG retrieves relevant information after extracting and splitting PDF text.",
+      "answerable": true,
+      "relevant_sources": ["rag_intro.pdf"]
+    },
+    {
+      "id": 23,
+      "question": "What are the three PDF processing steps described?",
+      "expected_answer": "Extracting text, splitting it into chunks, and retrieving relevant information.",
+      "answerable": true,
+      "relevant_sources": ["rag_intro.pdf"]
+    },
+    {
+      "id": 24,
+      "question": "Does PDF processing involve text extraction?",
+      "expected_answer": "Yes. RAG extracts text from PDF documents.",
+      "answerable": true,
+      "relevant_sources": ["rag_intro.pdf"]
+    },
+    {
+      "id": 25,
+      "question": "Is PDF text split into chunks?",
+      "expected_answer": "Yes. The extracted PDF text is split into chunks.",
+      "answerable": true,
+      "relevant_sources": ["rag_intro.pdf"]
+    },
+    {
+      "id": 26,
+      "question": "What type of information is retrieved after PDF text is split?",
+      "expected_answer": "Relevant information is retrieved.",
+      "answerable": true,
+      "relevant_sources": ["rag_intro.pdf"]
+    },
+    {
+      "id": 27,
+      "question": "Does the PDF document describe RAG?",
+      "expected_answer": "Yes. It describes how RAG processes PDF documents.",
+      "answerable": true,
+      "relevant_sources": ["rag_intro.pdf"]
+    },
+    {
+      "id": 28,
+      "question": "Are text extraction and chunking part of the described PDF workflow?",
+      "expected_answer": "Yes. RAG extracts text from PDFs and splits the extracted text into chunks.",
+      "answerable": true,
+      "relevant_sources": ["rag_intro.pdf"]
+    },
+    {
+      "id": 29,
+      "question": "How are information retrieval and language models related in RAG?",
+      "expected_answer": "RAG combines information retrieval with large language models.",
+      "answerable": true,
+      "relevant_sources": ["rag_intro.txt"]
+    },
+    {
+      "id": 30,
+      "question": "What is stored in FAISS according to the document?",
+      "expected_answer": "Embeddings are stored in a vector database such as FAISS.",
+      "answerable": true,
+      "relevant_sources": ["rag_intro.txt"]
+    },
+    {
+      "id": 31,
+      "question": "Does the RAG workflow pass retrieved chunks to a language model?",
+      "expected_answer": "Yes. Retrieved information is passed to a language model to generate a grounded answer.",
+      "answerable": true,
+      "relevant_sources": ["rag_intro.txt"]
+    },
+    {
+      "id": 32,
+      "question": "What connects document chunks with vector databases in RAG?",
+      "expected_answer": "Each chunk is converted into an embedding, and embeddings are stored in a vector database.",
+      "answerable": true,
+      "relevant_sources": ["rag_intro.txt"]
+    },
+    {
+      "id": 33,
+      "question": "What is the overall purpose of the RAG workflow described in the documents?",
+      "expected_answer": "RAG retrieves relevant information and uses a language model to generate a grounded answer.",
+      "answerable": true,
+      "relevant_sources": ["rag_intro.txt"]
+    },
+    {
+      "id": 34,
+      "question": "Who founded ISRO?",
+      "expected_answer": null,
+      "answerable": false,
+      "relevant_sources": []
+    },
+    {
+      "id": 35,
+      "question": "What is the capital of France?",
+      "expected_answer": null,
+      "answerable": false,
+      "relevant_sources": []
+    },
+    {
+      "id": 36,
+      "question": "What is the latest version of Python?",
+      "expected_answer": null,
+      "answerable": false,
+      "relevant_sources": []
+    },
+    {
+      "id": 37,
+      "question": "What is the population of Hyderabad?",
+      "expected_answer": null,
+      "answerable": false,
+      "relevant_sources": []
+    },
+    {
+      "id": 38,
+      "question": "Who developed the Transformer architecture?",
+      "expected_answer": null,
+      "answerable": false,
+      "relevant_sources": []
+    },
+    {
+      "id": 39,
+      "question": "What is the difference between supervised and unsupervised learning?",
+      "expected_answer": null,
+      "answerable": false,
+      "relevant_sources": []
+    },
+    {
+      "id": 40,
+      "question": "Which company created the FAISS library?",
+      "expected_answer": null,
+      "answerable": false,
+      "relevant_sources": []
+    }
+  ]
+}

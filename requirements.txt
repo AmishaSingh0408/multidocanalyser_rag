@@ -1,0 +1,9 @@
+sentence-transformers
+faiss-cpu
+pymupdf
+nltk
+numpy
+pandas
+ollama
+python-dotenv
+pytest

@@ -1,0 +1,628 @@
+[
+    {
+        "id": 1,
+        "question": "What does RAG stand for?",
+        "expected_answer": "Retrieval-Augmented Generation.",
+        "generated_answer": "RAG stands for Retrieval-Augmented Generation. (Source: rag_intro.txt)",
+        "answerable": true,
+        "actual_sources": [
+            "rag_intro.txt"
+        ],
+        "expected_sources": [
+            "rag_intro.txt"
+        ],
+        "token_f1": 0.5,
+        "cache_hit": false,
+        "latency_seconds": 0.09914289996959269
+    },
+    {
+        "id": 2,
+        "question": "What does Retrieval-Augmented Generation combine?",
+        "expected_answer": "It combines information retrieval with large language models.",
+        "generated_answer": "Retrieval-Augmented Generation combines information retrieval with large language models. (Source: rag_intro.txt)",
+        "answerable": true,
+        "actual_sources": [
+            "rag_intro.txt"
+        ],
+        "expected_sources": [
+            "rag_intro.txt"
+        ],
+        "token_f1": 0.6666666666666667,
+        "cache_hit": false,
+        "latency_seconds": 118.43659689999186
+    },
+    {
+        "id": 3,
+        "question": "What is the first step in the RAG document processing workflow?",
+        "expected_answer": "Documents are converted into smaller chunks.",
+        "generated_answer": "The first step in the RAG document processing workflow is converting documents into smaller chunks. (Source: rag_intro.pdf)",
+        "answerable": true,
+        "actual_sources": [
+            "rag_intro.pdf",
+            "rag_intro.txt"
+        ],
+        "expected_sources": [
+            "rag_intro.txt"
+        ],
+        "token_f1": 0.3333333333333333,
+        "cache_hit": false,
+        "latency_seconds": 21.91302509995876
+    },
+    {
+        "id": 4,
+        "question": "What happens after documents are divided into chunks?",
+        "expected_answer": "Each chunk is converted into a numerical representation called an embedding.",
+        "generated_answer": "After documents are divided into chunks, each chunk is converted into a numerical representation called an embedding. (Source: rag_intro.txt)",
+        "answerable": true,
+        "actual_sources": [
+            "rag_intro.pdf",
+            "rag_intro.txt"
+        ],
+        "expected_sources": [
+            "rag_intro.txt"
+        ],
+        "token_f1": 0.7096774193548387,
+        "cache_hit": false,
+        "latency_seconds": 12.917825100012124
+    },
+    {
+        "id": 5,
+        "question": "What is an embedding?",
+        "expected_answer": "An embedding is a numerical representation of a chunk of text.",
+        "generated_answer": "An embedding is a numerical representation of a text chunk.\n\n(Source: rag_intro.txt)",
+        "answerable": true,
+        "actual_sources": [
+            "rag_intro.txt"
+        ],
+        "expected_sources": [
+            "rag_intro.txt"
+        ],
+        "token_f1": 0.8333333333333333,
+        "cache_hit": false,
+        "latency_seconds": 10.907605700020213
+    },
+    {
+        "id": 6,
+        "question": "Where are embeddings stored?",
+        "expected_answer": "Embeddings are stored in a vector database.",
+        "generated_answer": "Embeddings are stored in a vector database such as FAISS. (Source: rag_intro.txt)",
+        "answerable": true,
+        "actual_sources": [
+            "rag_intro.txt"
+        ],
+        "expected_sources": [
+            "rag_intro.txt"
+        ],
+        "token_f1": 0.7000000000000001,
+        "cache_hit": false,
+        "latency_seconds": 7.997333900013473
+    },
+    {
+        "id": 7,
+        "question": "Which vector database is mentioned in the document?",
+        "expected_answer": "FAISS.",
+        "generated_answer": "FAISS\n\n(Source: rag_intro.txt)",
+        "answerable": true,
+        "actual_sources": [
+            "rag_intro.txt"
+        ],
+        "expected_sources": [
+            "rag_intro.txt"
+        ],
+        "token_f1": 0.4,
+        "cache_hit": false,
+        "latency_seconds": 6.217890799976885
+    },
+    {
+        "id": 8,
+        "question": "What happens when a user asks a question in a RAG system?",
+        "expected_answer": "The system retrieves the most relevant chunks.",
+        "generated_answer": "When a user asks a question in a RAG system, the system first retrieves the most relevant chunks from the documents, then passes this information to a language model to generate a grounded answer. (Source: rag_intro.txt)",
+        "answerable": true,
+        "actual_sources": [
+            "rag_intro.txt"
+        ],
+        "expected_sources": [
+            "rag_intro.txt"
+        ],
+        "token_f1": 0.3181818181818182,
+        "cache_hit": false,
+        "latency_seconds": 19.710797999985516
+    },
+    {
+        "id": 9,
+        "question": "What happens to the retrieved information?",
+        "expected_answer": "It is passed to a language model to generate a grounded answer.",
+        "generated_answer": "The retrieved information is passed to a language model to generate a grounded answer. (Source: rag_intro.txt)",
+        "answerable": true,
+        "actual_sources": [
+            "rag_intro.txt"
+        ],
+        "expected_sources": [
+            "rag_intro.txt"
+        ],
+        "token_f1": 0.7586206896551724,
+        "cache_hit": false,
+        "latency_seconds": 11.573427999974228
+    },
+    {
+        "id": 10,
+        "question": "What generates the final answer in RAG?",
+        "expected_answer": "A language model generates the answer using the retrieved information.",
+        "generated_answer": "A language model generates the final answer in RAG.\n\n(Source: rag_intro.txt)",
+        "answerable": true,
+        "actual_sources": [
+            "rag_intro.txt"
+        ],
+        "expected_sources": [
+            "rag_intro.txt"
+        ],
+        "token_f1": 0.5454545454545454,
+        "cache_hit": false,
+        "latency_seconds": 13.756306600000244
+    },
+    {
+        "id": 11,
+        "question": "Does RAG use information retrieval?",
+        "expected_answer": "Yes. RAG combines information retrieval with large language models.",
+        "generated_answer": "Yes, RAG uses information retrieval as part of its process.\n\n(Source: rag_intro.txt)",
+        "answerable": true,
+        "actual_sources": [
+            "rag_intro.txt"
+        ],
+        "expected_sources": [
+            "rag_intro.txt"
+        ],
+        "token_f1": 0.3636363636363637,
+        "cache_hit": false,
+        "latency_seconds": 6.480674499995075
+    },
+    {
+        "id": 12,
+        "question": "Are documents processed as smaller chunks in RAG?",
+        "expected_answer": "Yes. Documents are converted into smaller chunks.",
+        "generated_answer": "Yes, documents are processed as smaller chunks in RAG.\n\n(Source: rag_intro.pdf)",
+        "answerable": true,
+        "actual_sources": [
+            "rag_intro.pdf",
+            "rag_intro.txt"
+        ],
+        "expected_sources": [
+            "rag_intro.txt"
+        ],
+        "token_f1": 0.5263157894736842,
+        "cache_hit": false,
+        "latency_seconds": 9.18254289997276
+    },
+    {
+        "id": 13,
+        "question": "Are embeddings numerical representations?",
+        "expected_answer": "Yes. Each chunk is converted into a numerical representation called an embedding.",
+        "generated_answer": "Yes, embeddings are numerical representations.\n\n(Source: rag_intro.txt)",
+        "answerable": true,
+        "actual_sources": [
+            "rag_intro.txt"
+        ],
+        "expected_sources": [
+            "rag_intro.txt"
+        ],
+        "token_f1": 0.2,
+        "cache_hit": false,
+        "latency_seconds": 8.060958000016399
+    },
+    {
+        "id": 14,
+        "question": "Does RAG retrieve relevant chunks when a user asks a question?",
+        "expected_answer": "Yes. The system retrieves the most relevant chunks for the question.",
+        "generated_answer": "Yes, RAG retrieves relevant chunks when a user asks a question.\n\n(Source: rag_intro.txt)",
+        "answerable": true,
+        "actual_sources": [
+            "rag_intro.txt"
+        ],
+        "expected_sources": [
+            "rag_intro.txt"
+        ],
+        "token_f1": 0.4,
+        "cache_hit": false,
+        "latency_seconds": 11.492141700000502
+    },
+    {
+        "id": 15,
+        "question": "What is the purpose of retrieving chunks?",
+        "expected_answer": "The retrieved information is passed to a language model to generate a grounded answer.",
+        "generated_answer": "The purpose of retrieving chunks is to extract relevant information from the text for further processing, such as converting them into numerical representations called embeddings.\n\n(Source: rag_intro.txt)",
+        "answerable": true,
+        "actual_sources": [
+            "rag_intro.pdf",
+            "rag_intro.txt"
+        ],
+        "expected_sources": [
+            "rag_intro.txt"
+        ],
+        "token_f1": 0.19047619047619047,
+        "cache_hit": false,
+        "latency_seconds": 11.397795099997893
+    },
+    {
+        "id": 16,
+        "question": "Which type of database stores embeddings?",
+        "expected_answer": "A vector database stores embeddings.",
+        "generated_answer": "A vector database such as FAISS stores embeddings.\n\n(Source: rag_intro.txt)",
+        "answerable": true,
+        "actual_sources": [
+            "rag_intro.txt"
+        ],
+        "expected_sources": [
+            "rag_intro.txt"
+        ],
+        "token_f1": 0.625,
+        "cache_hit": false,
+        "latency_seconds": 8.691447400022298
+    },
+    {
+        "id": 17,
+        "question": "What does the language model receive in the RAG workflow?",
+        "expected_answer": "The language model receives the retrieved information.",
+        "generated_answer": "The language model receives the retrieved information in the RAG workflow.\n\n(Source: rag_intro.txt)",
+        "answerable": true,
+        "actual_sources": [
+            "rag_intro.txt"
+        ],
+        "expected_sources": [
+            "rag_intro.txt"
+        ],
+        "token_f1": 0.6666666666666666,
+        "cache_hit": false,
+        "latency_seconds": 9.954144200019073
+    },
+    {
+        "id": 18,
+        "question": "What kind of answer does RAG aim to generate?",
+        "expected_answer": "A grounded answer based on retrieved information.",
+        "generated_answer": "A grounded answer. (Source: rag_intro.txt)",
+        "answerable": true,
+        "actual_sources": [
+            "rag_intro.txt"
+        ],
+        "expected_sources": [
+            "rag_intro.txt"
+        ],
+        "token_f1": 0.4615384615384615,
+        "cache_hit": false,
+        "latency_seconds": 6.872285899997223
+    },
+    {
+        "id": 19,
+        "question": "How does RAG process PDF documents?",
+        "expected_answer": "It extracts text, splits it into chunks, and retrieves relevant information.",
+        "generated_answer": "RAG processes PDF documents by first extracting the text from the document. Then, it splits this text into smaller chunks. After that, RAG retrieves relevant information from these chunks. Finally, the retrieved information is passed to a language model to generate a grounded answer. (Source: rag_intro.pdf, rag_intro.txt)",
+        "answerable": true,
+        "actual_sources": [
+            "rag_intro.pdf",
+            "rag_intro.txt"
+        ],
+        "expected_sources": [
+            "rag_intro.pdf"
+        ],
+        "token_f1": 0.26666666666666666,
+        "cache_hit": false,
+        "latency_seconds": 18.864829399972223
+    },
+    {
+        "id": 20,
+        "question": "What is extracted from a PDF during RAG processing?",
+        "expected_answer": "Text is extracted from the PDF.",
+        "generated_answer": "During RAG processing, text is extracted from a PDF. This text is then split into smaller chunks for further processing. (Source: rag_intro.pdf)",
+        "answerable": true,
+        "actual_sources": [
+            "rag_intro.pdf",
+            "rag_intro.txt"
+        ],
+        "expected_sources": [
+            "rag_intro.pdf"
+        ],
+        "token_f1": 0.3448275862068966,
+        "cache_hit": false,
+        "latency_seconds": 9.279533399967477
+    },
+    {
+        "id": 21,
+        "question": "What happens after text is extracted from a PDF?",
+        "expected_answer": "The text is split into chunks.",
+        "generated_answer": "After text is extracted from a PDF, it is split into chunks and relevant information is retrieved.\n\n(Source: rag_intro.pdf, rag_intro.txt)",
+        "answerable": true,
+        "actual_sources": [
+            "rag_intro.pdf",
+            "rag_intro.txt"
+        ],
+        "expected_sources": [
+            "rag_intro.pdf"
+        ],
+        "token_f1": 0.35714285714285715,
+        "cache_hit": false,
+        "latency_seconds": 12.478886700002477
+    },
+    {
+        "id": 22,
+        "question": "Does RAG retrieve relevant information from PDF documents?",
+        "expected_answer": "Yes. RAG retrieves relevant information after extracting and splitting PDF text.",
+        "generated_answer": "Yes, RAG retrieves relevant information from PDF documents by extracting text, splitting it into chunks, and then retrieving relevant information. (Source: rag_intro.pdf)",
+        "answerable": true,
+        "actual_sources": [
+            "rag_intro.pdf",
+            "rag_intro.txt"
+        ],
+        "expected_sources": [
+            "rag_intro.pdf"
+        ],
+        "token_f1": 0.5882352941176471,
+        "cache_hit": false,
+        "latency_seconds": 14.350099500035867
+    },
+    {
+        "id": 23,
+        "question": "What are the three PDF processing steps described?",
+        "expected_answer": "Extracting text, splitting it into chunks, and retrieving relevant information.",
+        "generated_answer": "The three PDF processing steps described are extracting text from the PDF, splitting the extracted text into chunks, and converting each chunk into a numerical representation called an embedding.\n\n(Source: rag_intro.pdf, rag_intro.txt)",
+        "answerable": true,
+        "actual_sources": [
+            "rag_intro.pdf",
+            "rag_intro.txt"
+        ],
+        "expected_sources": [
+            "rag_intro.pdf"
+        ],
+        "token_f1": 0.2727272727272727,
+        "cache_hit": false,
+        "latency_seconds": 16.042500899988227
+    },
+    {
+        "id": 24,
+        "question": "Does PDF processing involve text extraction?",
+        "expected_answer": "Yes. RAG extracts text from PDF documents.",
+        "generated_answer": "Yes, PDF processing involves text extraction as part of the initial step in the RAG workflow.\n\n(Source: rag_intro.pdf, rag_intro.txt)",
+        "answerable": true,
+        "actual_sources": [
+            "rag_intro.pdf",
+            "rag_intro.txt"
+        ],
+        "expected_sources": [
+            "rag_intro.pdf"
+        ],
+        "token_f1": 0.2857142857142857,
+        "cache_hit": false,
+        "latency_seconds": 11.110662100021727
+    },
+    {
+        "id": 25,
+        "question": "Is PDF text split into chunks?",
+        "expected_answer": "Yes. The extracted PDF text is split into chunks.",
+        "generated_answer": "Yes, according to the information in rag_intro.pdf, PDF documents are processed by extracting text and splitting it into chunks. (Source: rag_intro.pdf)",
+        "answerable": true,
+        "actual_sources": [
+            "rag_intro.pdf",
+            "rag_intro.txt"
+        ],
+        "expected_sources": [
+            "rag_intro.pdf"
+        ],
+        "token_f1": 0.37500000000000006,
+        "cache_hit": false,
+        "latency_seconds": 11.65956440003356
+    },
+    {
+        "id": 26,
+        "question": "What type of information is retrieved after PDF text is split?",
+        "expected_answer": "Relevant information is retrieved.",
+        "generated_answer": "Relevant information chunks\n\nSOURCE: rag_intro.pdf",
+        "answerable": true,
+        "actual_sources": [
+            "rag_intro.pdf",
+            "rag_intro.txt"
+        ],
+        "expected_sources": [
+            "rag_intro.pdf"
+        ],
+        "token_f1": 0.4,
+        "cache_hit": false,
+        "latency_seconds": 7.652938899991568
+    },
+    {
+        "id": 27,
+        "question": "Does the PDF document describe RAG?",
+        "expected_answer": "Yes. It describes how RAG processes PDF documents.",
+        "generated_answer": "No, the PDF document does not describe RAG in detail. It only mentions that RAG processes PDF documents by extracting text and retrieving relevant information. The detailed description of RAG is provided in the text document. (Source: rag_intro.txt)",
+        "answerable": true,
+        "actual_sources": [
+            "rag_intro.pdf",
+            "rag_intro.txt"
+        ],
+        "expected_sources": [
+            "rag_intro.pdf"
+        ],
+        "token_f1": 0.21276595744680848,
+        "cache_hit": false,
+        "latency_seconds": 16.0340176000027
+    },
+    {
+        "id": 28,
+        "question": "Are text extraction and chunking part of the described PDF workflow?",
+        "expected_answer": "Yes. RAG extracts text from PDFs and splits the extracted text into chunks.",
+        "generated_answer": "Yes, text extraction and chunking are part of the described PDF workflow.\n\n(Source: rag_intro.pdf, rag_intro.txt)",
+        "answerable": true,
+        "actual_sources": [
+            "rag_intro.pdf",
+            "rag_intro.txt"
+        ],
+        "expected_sources": [
+            "rag_intro.pdf"
+        ],
+        "token_f1": 0.26666666666666666,
+        "cache_hit": false,
+        "latency_seconds": 12.255085100012366
+    },
+    {
+        "id": 29,
+        "question": "How are information retrieval and language models related in RAG?",
+        "expected_answer": "RAG combines information retrieval with large language models.",
+        "generated_answer": "In RAG, information retrieval is used to fetch relevant documents or passages, which are then converted into smaller chunks. These chunks are fed into a language model to generate a grounded answer. (Source: rag_intro.txt)",
+        "answerable": true,
+        "actual_sources": [
+            "rag_intro.txt"
+        ],
+        "expected_sources": [
+            "rag_intro.txt"
+        ],
+        "token_f1": 0.18604651162790695,
+        "cache_hit": false,
+        "latency_seconds": 13.721075300010853
+    },
+    {
+        "id": 30,
+        "question": "What is stored in FAISS according to the document?",
+        "expected_answer": "Embeddings are stored in a vector database such as FAISS.",
+        "generated_answer": "Embeddings are stored in FAISS. (Source: rag_intro.txt)",
+        "answerable": true,
+        "actual_sources": [
+            "rag_intro.txt"
+        ],
+        "expected_sources": [
+            "rag_intro.txt"
+        ],
+        "token_f1": 0.5555555555555556,
+        "cache_hit": false,
+        "latency_seconds": 10.68802499998128
+    },
+    {
+        "id": 31,
+        "question": "Does the RAG workflow pass retrieved chunks to a language model?",
+        "expected_answer": "Yes. Retrieved information is passed to a language model to generate a grounded answer.",
+        "generated_answer": "Yes, the RAG workflow passes retrieved chunks to a language model.\n\n(Source: rag_intro.txt)",
+        "answerable": true,
+        "actual_sources": [
+            "rag_intro.txt"
+        ],
+        "expected_sources": [
+            "rag_intro.txt"
+        ],
+        "token_f1": 0.42857142857142855,
+        "cache_hit": false,
+        "latency_seconds": 12.259400199982338
+    },
+    {
+        "id": 32,
+        "question": "What connects document chunks with vector databases in RAG?",
+        "expected_answer": "Each chunk is converted into an embedding, and embeddings are stored in a vector database.",
+        "generated_answer": "The conversion of document chunks into numerical representations called embeddings.\n\n(Source: rag_intro.txt)",
+        "answerable": true,
+        "actual_sources": [
+            "rag_intro.txt"
+        ],
+        "expected_sources": [
+            "rag_intro.txt"
+        ],
+        "token_f1": 0.14285714285714288,
+        "cache_hit": false,
+        "latency_seconds": 11.868136000004597
+    },
+    {
+        "id": 33,
+        "question": "What is the overall purpose of the RAG workflow described in the documents?",
+        "expected_answer": "RAG retrieves relevant information and uses a language model to generate a grounded answer.",
+        "generated_answer": "The overall purpose of the RAG workflow is to combine information retrieval with large language models to generate grounded answers to user questions by first converting documents into smaller chunks and then passing the retrieved information to a language model. (Source: rag_intro.txt)",
+        "answerable": true,
+        "actual_sources": [
+            "rag_intro.txt"
+        ],
+        "expected_sources": [
+            "rag_intro.txt"
+        ],
+        "token_f1": 0.31578947368421056,
+        "cache_hit": false,
+        "latency_seconds": 14.464370300003793
+    },
+    {
+        "id": 34,
+        "question": "Who founded ISRO?",
+        "expected_answer": null,
+        "generated_answer": "I don't know based on the provided documents.",
+        "answerable": false,
+        "actual_sources": [],
+        "expected_sources": [],
+        "token_f1": null,
+        "cache_hit": false,
+        "latency_seconds": 1.0938518000184558
+    },
+    {
+        "id": 35,
+        "question": "What is the capital of France?",
+        "expected_answer": null,
+        "generated_answer": "I don't know based on the provided documents.",
+        "answerable": false,
+        "actual_sources": [],
+        "expected_sources": [],
+        "token_f1": null,
+        "cache_hit": false,
+        "latency_seconds": 0.9177565999561921
+    },
+    {
+        "id": 36,
+        "question": "What is the latest version of Python?",
+        "expected_answer": null,
+        "generated_answer": "I don't know based on the provided documents.",
+        "answerable": false,
+        "actual_sources": [],
+        "expected_sources": [],
+        "token_f1": null,
+        "cache_hit": false,
+        "latency_seconds": 0.35847020003711805
+    },
+    {
+        "id": 37,
+        "question": "What is the population of Hyderabad?",
+        "expected_answer": null,
+        "generated_answer": "I don't know based on the provided documents.",
+        "answerable": false,
+        "actual_sources": [],
+        "expected_sources": [],
+        "token_f1": null,
+        "cache_hit": false,
+        "latency_seconds": 0.5045193000114523
+    },
+    {
+        "id": 38,
+        "question": "Who developed the Transformer architecture?",
+        "expected_answer": null,
+        "generated_answer": "I don't know based on the provided documents.",
+        "answerable": false,
+        "actual_sources": [],
+        "expected_sources": [],
+        "token_f1": null,
+        "cache_hit": false,
+        "latency_seconds": 0.8453807000187226
+    },
+    {
+        "id": 39,
+        "question": "What is the difference between supervised and unsupervised learning?",
+        "expected_answer": null,
+        "generated_answer": "I don't know based on the provided documents.",
+        "answerable": false,
+        "actual_sources": [],
+        "expected_sources": [],
+        "token_f1": null,
+        "cache_hit": false,
+        "latency_seconds": 0.34948590002022684
+    },
+    {
+        "id": 40,
+        "question": "Which company created the FAISS library?",
+        "expected_answer": null,
+        "generated_answer": "I don't know based on the provided documents.",
+        "answerable": false,
+        "actual_sources": [],
+        "expected_sources": [],
+        "token_f1": null,
+        "cache_hit": false,
+        "latency_seconds": 0.720850000041537
+    }
+]
