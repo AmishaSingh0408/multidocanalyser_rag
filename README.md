@@ -222,10 +222,10 @@ The checked-in `evaluation/generation_results.json` contains the recorded 40-que
 
 | Metric | Result |
 |---|---:|
-| Mean Token F1 across answerable questions | 0.4302 |
+| Mean Token F1 across answerable questions | 0.5387 |
 | Correct abstention accuracy | 100.00% (7/7) |
 | Expected-source coverage | 100.00% |
-| Filename-based citation coverage | 100.00% |
+| Filename-based citation coverage | 9.09% |
 | False answers on unanswerable questions | 0 |
 
 **How to interpret these metrics:**
