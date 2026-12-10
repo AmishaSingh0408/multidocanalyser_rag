@@ -27,14 +27,16 @@ flowchart TD
         G --> J
         J --> K["Retrieved chunks + source metadata"]
         K --> L["LLM generator"]
-        L --> M["Phi-3 Mini via Ollama"]
-        L --> N["Direct document extraction<br/>for supported abbreviation questions"]
-        M --> O["Grounded answer or abstention"]
+        L --> C{"Supported abbreviation<br/>pattern found in retrieved text?"}
+        C -->|"Yes"| N["Direct extraction<br/>from document text"]
+        C -->|"No"| M["Phi-3 Mini via Ollama"]
+        M --> O["Generated answer or abstention"]
         N --> O
-        O --> P["Return answer + source documents"]
-        P --> S{"Retrieved chunks and<br/>non-abstaining answer?"}
+        O --> S{"Retrieved chunks and<br/>non-abstaining answer?"}
         S -->|"Yes"| T["Store answer in semantic cache"]
-        S -->|"No"| U["Do not cache"]
+        S -->|"No"| U["Skip cache"]
+        T --> P["Return answer + source documents"]
+        U --> P
     end
 
     subgraph EVALUATION["3. Evaluation"]
@@ -216,14 +218,14 @@ Configuration: Top-K = 3, score threshold = 0.32, chunk size = 20, overlap = 0.
 
 #### Generation evaluation
 
-Best recorded prompt experiment:
+The checked-in `evaluation/generation_results.json` contains the recorded 40-question run:
 
 | Metric | Result |
 |---|---:|
-| Mean Token F1 across answerable questions | 0.5426 |
+| Mean Token F1 across answerable questions | 0.4302 |
 | Correct abstention accuracy | 100.00% (7/7) |
 | Expected-source coverage | 100.00% |
-| Filename-based citation coverage | 6.06% |
+| Filename-based citation coverage | 100.00% |
 | False answers on unanswerable questions | 0 |
 
 **How to interpret these metrics:**
